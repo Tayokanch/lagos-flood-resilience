@@ -48,5 +48,38 @@ Performed a potential flood-exposure analysis for Eti-Osa LGA using
 4. **Intersection** — combined low-elevation areas and water-proximity zones to identify potential flood-exposure areas.
 5. **Clip** — extracted settlement extents falling within the potential flood-exposure zone.
 
-- This task demonstrated the integration of raster and vector - processing
-- using Python to automate a geospatial flood-exposure screening workflow.
+6. Low-Elevation Analysis — Eti-Osa LGA
+
+I performed raster clipping and reclassification using
+**Rasterio, GeoPandas and NumPy** to identify areas with
+an elevation of 5 metres or below within Eti-Osa LGA.
+
+### Workflow
+
+1. Loaded the DEM raster and Eti-Osa LGA boundary.
+2. Reprojected the boundary to match the DEM's CRS.
+3. Clipped the DEM to the Eti-Osa boundary.
+4. Identified valid elevation cells by excluding NoData values.
+5. Reclassified the elevation values using NumPy's `np.where()`.
+
+   | Cell value | Description |
+   |------------|-------------|
+   | 1 | Elevation ≤ 5 m |
+   | 0 | Elevation > 5 m |
+   | 255 | NoData |
+
+6. Converted the output data type from `int16` to `uint8`
+   to reduce storage requirements.
+7. Updated the raster metadata, including width, height,
+   transform, data type and NoData value.
+8. Exported the reclassified raster as `eti_osa_low_elevation.tif`.
+
+### Outcome
+
+I successfully generated a classified raster identifying
+low-elevation areas within Eti-Osa LGA.
+
+This serves as an input for my potential flood-exposure
+analysis, where low-elevation areas will be combined
+with water-proximity zones.
+

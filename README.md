@@ -12,7 +12,7 @@
   Which settlement areas in Eti-Osa may be exposed to flooding, what dated flood evidence is available, and how could road disruption affect access to essential services?
 
 
-#### `NOTE:` This repo documents my 12months GeoDevLabAfrica Cohort-One Project workflow. See full [project-brief.md](doc/01-project-brief.md) here 
+#### `NOTE:` This repo documents my 12months GeoDevLabAfrica Cohort-One Project workflow. See full [project-brief.md](/project-brief.md) here 
 
 ---
 # Project Progress
@@ -51,7 +51,7 @@ This month was about defining a spatial problem `Lagos Flood Resilience and Acce
 
 A clearly defined spatial problem, study area and initial dataset requirements were established.
 
-**Task documentation:** [`project-brief.md`](/doc/01-project-brief.md)
+**Task documentation:** [`project-brief.md`](project-brief.md)
 
 
 ## Week 2 — Getting and Describing the Data
@@ -77,7 +77,7 @@ A clearly defined spatial problem, study area and initial dataset requirements w
 
 The outcome was an organised and structured project folder and dataset with a clear documentaion before starting any analysis
 
-**Task documentation:** [`data-notes.md`](/doc/02-data-notes.md)
+**Task documentation:** [`data-notes.md`](data-notes.md)
 
 
 ---
@@ -96,7 +96,7 @@ The outcome was an organised and structured project folder and dataset with a cl
 
 A consistent set of **clipped and projected datasets** was produced, creating datasets ready and appropriate for the analysis 
 
-**Task documentation:** [`data-preparation.md`](/doc/03-data-preparation.md)
+**Task documentation:** [`data-preparation.md`](/data-preparation.md)
 
 ## Week 4 — Spatial Operations and Analysis
 
@@ -123,7 +123,7 @@ Out of **5,895 mapped settlement extents**, **2,264 (38.4%)** have some area wit
 These outputs provide the foundation for identifying low-lying settlements near major water features and for further analysis of flood exposure and its potential effects on access to essential services in Eti-Osa LGA.
 
 
-**Task documentation:** [`month-1-summary.md`](month-1-summary.md)
+**Task documentation:** [`month-1-summary.md`](month-01-and-02/month-1-summary.md)
 
 
 ## Month 2: Development Environment and Early Python
@@ -143,7 +143,7 @@ Established a Python Development Environment
 
 ## Task file
 
-[hello.py](/hello.py)
+[hello.py](month-01-and-02/hello.py)
 
 ## Week 6: Python Virtual Environment and Project setup with UV
 
@@ -158,19 +158,19 @@ Established a Python Development Environment
 
 ## Task script
 
-[check.py](/check.py)
+[check.py](month-01-and-02/check.py)
 
 
 ## Week 7: Python Fundamentals – Six Core Concepts (Variables, Data Types, Lists, Loops, Conditionals, and Functions)
 
 ### Tasks Completed
-- Created a `csv` named [`ward.csv`](ward.csv) containing **areas** and **wards**
-- Created a script file named [`analyse.py`](analyse.py)
+- Created a `csv` named [`ward.csv`](month-01-and-02/wards.csv) containing **areas** and **wards**
+- Created a script file named [`analyse.py`](month-01-and-02/analyse.py)
 - Wrote a script to *Read* the csv file, converted each areas and classified each ward
 
 ## Task script
 
-[`analyse.py`](analyse.py)
+[`analyse.py`](month-01-and-02/analyse.py)
 
 
 ## Week 8: Python, Files and data
@@ -185,13 +185,13 @@ Established a Python Development Environment
 
 
 ## Task Completed
-- Created script filename ['inspect_data.py'](inspect_data.py)
+- Created script filename ['inspect_data.py'](month-01-and-02/inspect_data.py)
 - Wrote a function named inspect_column() that takes 2 argument arg1: filename and arg2:column
 - use  csv.DictReader() to read the `csv filename` and hand it back as a dictionary
 - The function returns the smallest, largest, and count in the list of the dictionaries
 - Called the functions with 2 seperate parameters
-  - inspect_column([my-project/data/processed/flood_exposed_settlement.csv]('my-project/data/processed/flood_exposed_settlement.csv'), 'exposed_settlement_area_km2')
-  - inspect_column([my-project/data/processed/flood_exposed_settlement.csv]('my-project/data/processed/flood_exposed_settlement.csv)', 'total_settlement_area_km2')
+  - inspect_column([month-01-and-02/data/processed/flood_exposed_settlement.csv]('month-01-and-02/data/processed/flood_exposed_settlement.cs'), 'exposed_settlement_area_km2')
+  - inspect_column([month-01-and-02/data/processed/flood_exposed_settlement.csv]('month-01-and-02/data/processed/flood_exposed_settlement.csv)', 'total_settlement_area_km2')
 
 ## Week 9 Code consolidation and refacturing
 
