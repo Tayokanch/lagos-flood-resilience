@@ -75,7 +75,8 @@ analyse and visualise areas with elevation ≤ 5 m within Eti-Osa LGA.
 
 I produced two outputs:
 
-- A DEM visualisation showing actual elevation values ≤ 5 m. ![Eti-Osa Low-Elevation DEM](month-03/week-12/eti_osa_low_elevation_dem.png)
+- A DEM visualisation showing actual elevation values ≤ 5 m.
+  ![Eti-Osa Low-Elevation DEM](/month-03//week-12/eti_osa_low_elevation_dem.png)
 - A reclassified raster identifying low-elevation zones for
   further spatial analysis.[eti_osa_low_elevation](data/processed/eti_osa_low_elevation.tif)
 
