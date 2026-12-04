@@ -45,7 +45,7 @@ with rio.open('month-01-and-02/data/raw/etis_osa_DEM.tif') as src:
     # Mask NoData cells and cells with elevation above 5 m
     dem = np.ma.masked_where(low_elevation_mask == False, clipped)
 
-    fig, ax = plt.subplots(figsize=(8, 10))
+    fig, ax = plt.subplots(figsize=(6, 8))
 
     # Plot only valid low-elevation cells
     image = ax.imshow(dem[0], cmap='terrain')
