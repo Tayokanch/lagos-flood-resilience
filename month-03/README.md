@@ -37,49 +37,48 @@
   4. Band Arithmetic with *Numpy*, *Compute NDVI* from Landsat, and write the result as a new **GeoTIFF**
   5. How Perform a clip on a raster file to a boundary, calculate zonal statistics, reproject a raster and plot it
 
-### Task Completed
+### Task Completed: Low-Elevation Analysis — Eti-Osa LGA
 
-Performed a potential flood-exposure analysis for Eti-Osa LGA using
-**Rasterio, GeoPandas and NumPy** in **EPSG:32631 — WGS 84 / UTM Zone 31N**.
+I used **Rasterio, GeoPandas, NumPy and Matplotlib** to identify,
+analyse and visualise areas with elevation ≤ 5 m within Eti-Osa LGA.
 
-1. **Raster Arithmetic** — identified areas with elevation ≤ 5 m.
-2. **Buffer** — created 500 m proximity zones around selected water bodies and waterways.
-3. **Merge & Dissolve** — combined water-proximity zones into a unified layer.
-4. **Intersection** — combined low-elevation areas and water-proximity zones to identify potential flood-exposure areas.
-5. **Clip** — extracted settlement extents falling within the potential flood-exposure zone.
+#### Methodology
 
-6. Low-Elevation Analysis — Eti-Osa LGA
+1. Loaded the DEM and aligned the Eti-Osa boundary with its CRS.
+2. Clipped the DEM to the Eti-Osa boundary.
+3. Excluded NoData cells and selected elevations ≤ 5 m.
+4. Calculated the mean, minimum and maximum elevation.
+5. Masked unwanted cells and plotted a DEM showing only
+   valid elevations ≤ 5 m using Matplotlib.
+6. Reclassified the raster using NumPy's `np.where()`.
 
-I performed raster clipping and reclassification using
-**Rasterio, GeoPandas and NumPy** to identify areas with
-an elevation of 5 metres or below within Eti-Osa LGA.
-
-### Workflow
-
-1. Loaded the DEM raster and Eti-Osa LGA boundary.
-2. Reprojected the boundary to match the DEM's CRS.
-3. Clipped the DEM to the Eti-Osa boundary.
-4. Identified valid elevation cells by excluding NoData values.
-5. Reclassified the elevation values using NumPy's `np.where()`.
-
-   | Cell value | Description |
-   |------------|-------------|
+   | Cell value | Classification |
+   |------------|----------------|
    | 1 | Elevation ≤ 5 m |
    | 0 | Elevation > 5 m |
    | 255 | NoData |
 
-6. Converted the output data type from `int16` to `uint8`
-   to reduce storage requirements.
-7. Updated the raster metadata, including width, height,
-   transform, data type and NoData value.
-8. Exported the reclassified raster as `eti_osa_low_elevation.tif`.
+7. Converted the data type from `int16` to `uint8`.
+8. Updated the raster metadata and exported the classified GeoTIFF.
 
-### Outcome
+#### Results
 
-I successfully generated a classified raster identifying
-low-elevation areas within Eti-Osa LGA.
+| Statistic | Value |
+|-----------|-------|
+| CRS | EPSG:4326 — WGS 84 |
+| Elevation threshold | ≤ 5 m |
+| Mean elevation | 2.506 m |
+| Minimum elevation | -13 m |
+| Maximum elevation | 5 m |
 
-This serves as an input for my potential flood-exposure
-analysis, where low-elevation areas will be combined
-with water-proximity zones.
+#### Outcome
 
+I produced two outputs:
+
+- A DEM visualisation showing actual elevation values ≤ 5 m. [eti_osa_low_elevation](month-03/week-12/eti_osa_low_elevation_dem.png) 
+- A reclassified raster identifying low-elevation zones for
+  further spatial analysis.[eti_osa_low_elevation](data/processed/eti_osa_low_elevation.tif)
+
+These outputs support my potential flood-exposure analysis,
+where low-elevation zones will be combined with 500 m
+water-proximity zones.
