@@ -22,3 +22,5 @@ Thumbs.db
 
 /month-01-and-02/data/raw/*.tif
 /month-01-and-02/data/processed/*.tif
+
+month-03/week-12/__pycache__/
