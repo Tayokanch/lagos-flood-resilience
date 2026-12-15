@@ -83,3 +83,24 @@ I produced two outputs:
 These outputs support my potential flood-exposure analysis,
 where low-elevation zones will be combined with 500 m
 water-proximity zones.
+
+
+- ## Week13 : Batch processing and Automation
+
+
+  ### What I learnt
+
+  - Understood what `docstring`, functions **parameters** and **arguments**
+  - used `pathlib` to build paths, list files with patterns, determined the files stem and suffix.
+  - Iterating on all files in a folder and performing same process.
+  - used `try` and `except` to catch errors so bad files does not stop a whole batch and `raise` to stop a batch process on purpose with a clear message
+  - used `logging` to **Log** what a script did to the *screen* and to a *file*
+
+### Task Completed:
+
+- **batch clipping** : Automated batch clipping of selected GeoPackage and GeoJSON vector datasets to the Eti-Osa study area boundary, reprojecting outputs to EPSG:32631, exporting as GeoPackage files, and implementing input validation, overwrite protection, error handling, progress logging, and execution time tracking.
+  
+- **Major Water Bodies Extraction and Preprocessing**: Filtered and refined the natural water dataset to isolate major water bodies by excluding ponds, mangrove wetlands, and specific features based on names and unique IDs, reprojecting to EPSG:32631, exporting as a GeoPackage, and generating a processing summary of retained and excluded features.
+
+- **500m Buffer and Proximity Zone Analysis** : - Automated the generation of 500m buffers around selected water features, standardised their CRS to EPSG:32631, merged and dissolved overlapping buffers into a unified zone, clipped the resulting geometry to the Eti-Osa study area boundary, and exported both the buffer and proximity zones as GeoPackage datasets.
+

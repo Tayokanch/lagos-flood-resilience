@@ -1,0 +1,60 @@
+2026-12-05 23:12:09,695 INFO Skipping akinyele.csv, output already exists
+2026-12-05 23:12:09,712 INFO Finished 1 files in 0.0 seconds
+2026-12-05 23:12:09,722 ERROR Failed on egbeda.csv: missing columns: ['latitude', 'longitude']
+2026-12-05 23:12:09,724 INFO Finished 2 files in 0.0 seconds
+2026-12-05 23:12:09,731 INFO Skipping ibadan_north.csv, output already exists
+2026-12-05 23:12:09,736 INFO Finished 3 files in 0.0 seconds
+2026-12-05 23:12:09,740 INFO Skipping ibadan_north_east.csv, output already exists
+2026-12-05 23:12:09,742 INFO Finished 4 files in 0.0 seconds
+2026-12-05 23:12:09,754 INFO Skipping ibadan_south_west.csv, output already exists
+2026-12-05 23:12:09,756 INFO Finished 5 files in 0.1 seconds
+2026-12-05 23:12:09,760 INFO Skipping ido.csv, output already exists
+2026-12-05 23:12:09,763 INFO Finished 6 files in 0.1 seconds
+2026-12-05 23:12:35,798 INFO Skipping akinyele.csv, output already exists
+2026-12-05 23:12:35,814 INFO Finished 1 files in 0.0 seconds
+2026-12-05 23:12:35,827 ERROR Failed on egbeda.csv: missing columns: ['latitude', 'longitude']
+2026-12-05 23:12:35,830 INFO Finished 2 files in 0.0 seconds
+2026-12-05 23:12:35,837 INFO Skipping ibadan_north.csv, output already exists
+2026-12-05 23:12:35,839 INFO Finished 3 files in 0.0 seconds
+2026-12-05 23:12:35,845 INFO Skipping ibadan_north_east.csv, output already exists
+2026-12-05 23:12:35,847 INFO Finished 4 files in 0.0 seconds
+2026-12-05 23:12:35,854 INFO Skipping ibadan_south_west.csv, output already exists
+2026-12-05 23:12:35,856 INFO Finished 5 files in 0.1 seconds
+2026-12-05 23:12:35,862 INFO Skipping ido.csv, output already exists
+2026-12-05 23:12:35,863 INFO Finished 6 files in 0.1 seconds
+2026-12-06 11:07:21,863 INFO Skipping akinyele.csv, output already exists
+2026-12-06 11:07:21,893 INFO Finished 1 files in 0.0 seconds
+2026-12-06 11:07:21,909 ERROR Failed on egbeda.csv: missing columns: ['latitude', 'longitude']
+2026-12-06 11:07:21,912 INFO Finished 2 files in 0.1 seconds
+2026-12-06 11:07:21,987 INFO Skipping ibadan_north.csv, output already exists
+2026-12-06 11:07:21,989 INFO Finished 3 files in 0.1 seconds
+2026-12-06 11:07:21,993 INFO Skipping ibadan_north_east.csv, output already exists
+2026-12-06 11:07:22,005 INFO Finished 4 files in 0.1 seconds
+2026-12-06 11:07:22,012 INFO Skipping ibadan_south_west.csv, output already exists
+2026-12-06 11:07:22,015 INFO Finished 5 files in 0.2 seconds
+2026-12-06 11:07:22,020 INFO Skipping ido.csv, output already exists
+2026-12-06 11:07:22,022 INFO Finished 6 files in 0.2 seconds
+2026-12-06 11:18:49,123 INFO Skipping akinyele.csv, output already exists
+2026-12-06 11:18:49,141 INFO Finished 1 files in 0.0 seconds
+2026-12-06 11:18:49,158 ERROR Failed on egbeda.csv: missing columns: ['longitude']
+2026-12-06 11:18:49,160 INFO Finished 2 files in 0.0 seconds
+2026-12-06 11:18:49,164 INFO Skipping ibadan_north.csv, output already exists
+2026-12-06 11:18:49,166 INFO Finished 3 files in 0.0 seconds
+2026-12-06 11:18:49,170 INFO Skipping ibadan_north_east.csv, output already exists
+2026-12-06 11:18:49,172 INFO Finished 4 files in 0.0 seconds
+2026-12-06 11:18:49,177 INFO Skipping ibadan_south_west.csv, output already exists
+2026-12-06 11:18:49,179 INFO Finished 5 files in 0.1 seconds
+2026-12-06 11:18:49,183 INFO Skipping ido.csv, output already exists
+2026-12-06 11:18:49,185 INFO Finished 6 files in 0.1 seconds
+2026-12-06 11:19:22,508 INFO Skipping akinyele.csv, output already exists
+2026-12-06 11:19:22,516 INFO Finished 1 files in 0.0 seconds
+2026-12-06 11:19:23,076 INFO Converted egbeda.csv: 15
+2026-12-06 11:19:23,081 INFO Finished 2 files in 0.6 seconds
+2026-12-06 11:19:23,089 INFO Skipping ibadan_north.csv, output already exists
+2026-12-06 11:19:23,091 INFO Finished 3 files in 0.6 seconds
+2026-12-06 11:19:23,097 INFO Skipping ibadan_north_east.csv, output already exists
+2026-12-06 11:19:23,099 INFO Finished 4 files in 0.6 seconds
+2026-12-06 11:19:23,104 INFO Skipping ibadan_south_west.csv, output already exists
+2026-12-06 11:19:23,106 INFO Finished 5 files in 0.6 seconds
+2026-12-06 11:19:23,111 INFO Skipping ido.csv, output already exists
+2026-12-06 11:19:23,113 INFO Finished 6 files in 0.6 seconds
