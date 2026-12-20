@@ -4,9 +4,9 @@ from pathlib import Path
 
 import geopandas as gpd
 
-INPUT_FOLDER = Path('data/eti-osa-data/raw')
-OUT_FOLDER = Path('data/eti-osa-data/batch_result')
-LOG_FILE = Path('data/eti-osa-data/batch.log')
+INPUT_FOLDER = Path('eti-osa/data/raw')
+OUT_FOLDER = Path('eti-osa/data/process/batch_result')
+LOG_FILE = Path('eti-osa/data/batch.log')
 WORKING_CRS = 'EPSG:32631'
 OVERWRITE = False
 

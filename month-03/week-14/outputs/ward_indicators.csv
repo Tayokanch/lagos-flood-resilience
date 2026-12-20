@@ -1,0 +1,13 @@
+ward_name,lga_name,state,area_km2,facilities,nearest_km,pct_beyond_2km,mean_elev_m,mean_ndvi,population_2024
+Agodi,Ibadan North,Oyo,22.49,5,0.93,7.2,272.8,0.674,31200
+Bodija,Ibadan North,Oyo,22.49,7,0.65,0.0,220.1,0.75,45500
+Sabo,Ibadan North,Oyo,22.49,9,0.51,6.7,273.9,0.664,28800
+Mokola,Ibadan North,Oyo,22.51,5,0.89,12.1,254.4,0.71,39100
+Oke-Aremo,Ibadan North,Oyo,22.51,8,0.75,0.5,201.6,0.778,22400
+Yemetu,Ibadan North,Oyo,22.51,5,0.27,8.6,255.4,0.702,26700
+Inalende,Ibadan North,Oyo,22.53,2,1.01,47.6,235.9,0.827,19800
+Oke-Are,Ibadan North,Oyo,22.53,0,3.62,88.0,183.0,0.87,24300
+Basorun,Ibadan North,Oyo,22.53,0,3.56,89.6,236.8,0.821,35600
+Ashi,Ibadan North,Oyo,22.54,0,5.74,100.0,217.5,0.616,18900
+Samonda,Ibadan North,Oyo,22.54,0,7.58,100.0,164.5,0.703,41200
+Agbowo,Ibadan North,Oyo,22.54,0,8.31,100.0,218.4,0.604,52300

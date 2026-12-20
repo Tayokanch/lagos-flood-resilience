@@ -4,7 +4,6 @@ import numpy as np
 import rasterio as rio
 
 
-
 def eti_osa_dem_reclassify(clipped, clipped_transform, valid, low_elevation_mask, profile): 
     # Raclassify the Raster Cells
     low_elevation = np.where(

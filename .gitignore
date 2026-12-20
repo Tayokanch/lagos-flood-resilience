@@ -14,20 +14,13 @@ data/landsat/
 .DS_Store
 Thumbs.db
 
-## VS Code settings
-.vscode/
-
-## Project directory
-/my-project/
-
-/month-01-and-02/data/raw/*.tif
-/month-01-and-02/data/processed/*.tif
 
 month-03/week-12/__pycache__/
 
 month-03/week-13/__pycache__/
 
+eti-osa/data/raw/*.tif
+eti-osa/data/raw/*.TIF
 
-month-03/eti-osa-data/raw
-
-month-03/eti-osa-data/process
+eti-osa/data/process/*.tif
+eti-osa/data/process/*.TIF

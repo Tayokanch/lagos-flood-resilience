@@ -4,11 +4,6 @@
 Which mapped settlement extents in Eti-Osa LGA fall within land that is both **≤ 5m elevation** and **within 500m of selected water bodies or waterways**?
 
 ## Spatial Operations
-The analysis was carried out in **EPSG:32631 — WGS 84 / UTM zone 31N**.
-
-Key operations included:
-
-## Spatial Operations
 
 The analysis was carried out in **EPSG:32631 — WGS 84 / UTM zone 31N**.
 

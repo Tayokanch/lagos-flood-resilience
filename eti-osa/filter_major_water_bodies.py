@@ -2,8 +2,8 @@ import geopandas as gpd
 from pathlib import Path
 
 # Configuration
-INPUT_FOLDER = Path('eti-osa-data/raw')
-OUT_FOLDER = Path('eti-osa-data/process')
+INPUT_FOLDER = Path('eti-osa/data/raw')
+OUT_FOLDER = Path('eti-osa/data/process')
 
 WORKING_CRS = 'EPSG:32631'
 
